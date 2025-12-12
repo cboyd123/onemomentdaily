@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Moment Daily</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #F7F4ED;
+            color: #2C2825;
+            line-height: 1.8;
+            padding: 40px 20px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            max-width: 500px;
+            text-align: center;
+        }
+        .star {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 24px;
+        }
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            font-weight: 400;
+            margin-bottom: 12px;
+        }
+        .tagline {
+            color: #8B8680;
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .links a {
+            display: block;
+            background: #FDFCFA;
+            color: #2C2825;
+            text-decoration: none;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        .links a:hover {
+            background: #2C2825;
+            color: #F7F4ED;
+        }
+        .footer {
+            margin-top: 60px;
+            color: #8B8680;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <svg class="star" viewBox="0 0 100 100">
+            <path d="M50 5 C51.5 28, 72 48.5, 95 50 C72 51.5, 51.5 72, 50 95 C48.5 72, 28 51.5, 5 50 C28 48.5, 48.5 28, 50 5 Z" fill="#2C2825"/>
+        </svg>
+        <h1>One Moment Daily</h1>
+        <p class="tagline">A journal for the moments that matter.</p>
+        
+        <div class="links">
+            <a href="support.html">Support & FAQ</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+
+        <div class="footer">
+            © 2025 Christian Boyd. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
